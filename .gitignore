@@ -1,0 +1,16 @@
+.pio/
+.vscode/
+.idea/
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+*.log
+*.db
+*.user
+*.qm
+build/
+install/
+log/
+*.pem
+*.key
